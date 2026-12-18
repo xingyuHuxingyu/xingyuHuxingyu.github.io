@@ -186,3 +186,39 @@ A.thumbnail:hover {
   .profile-info p { margin-right: 0; }
   .profile-info h1 { font-size: 24px; }
 }
+
+html:has(#figure-viewer[open]) { overflow: hidden; }
+#figure-viewer {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  padding: 0;
+  border: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  background: transparent;
+  cursor: zoom-out;
+}
+#figure-viewer::backdrop { background: rgba(7, 16, 30, .88); }
+#figure-viewer[open] { display: grid; place-items: center; }
+#figure-viewer img {
+  max-width: 96vw;
+  max-height: calc(100vh - 112px);
+  max-height: calc(100dvh - 112px);
+  background: white;
+}
+#figure-viewer button {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid #fff8;
+  background: #162439;
+  color: white;
+  font: 30px/1 Arial, sans-serif;
+  cursor: pointer;
+}
