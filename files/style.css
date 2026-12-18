@@ -128,6 +128,9 @@ A.thumbnail:hover {
   font-size: 14px;
   line-height: 1.45;
 }
+#projects sup { color: #076a68; font: bold 12px/0 Arial, sans-serif; }
+.author-key { display: inline-block; margin-bottom: 12px; color: #526074; font: 12px Arial, sans-serif; }
+#projects h2 { margin-right: 10px; }
 #projects article {
   display: grid;
   grid-template-columns: 35% 1fr;
