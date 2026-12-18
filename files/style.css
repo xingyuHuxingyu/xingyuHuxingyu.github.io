@@ -121,3 +121,60 @@ A.thumbnail:hover {
 .inbox {
 	PADDING-BOTTOM: 7px; MARGIN-TOP: 5px
 }
+
+#projects {
+  clear: both;
+  max-width: 680px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+#projects article {
+  display: grid;
+  grid-template-columns: 35% 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 18px 0;
+  border-top: 1px solid #dbe4ec;
+}
+#projects article:last-child { border-bottom: 1px solid #dbe4ec; }
+.project-figure {
+  display: block;
+  padding: 5px;
+  border: 1px solid #dbe4ec;
+  border-radius: 8px;
+  cursor: zoom-in;
+}
+.project-figure:hover, .project-figure:focus-visible { border-color: #45688f; }
+.project-figure img { width: 100%; display: block; }
+#projects h3 { margin: 0; font-size: 20px; color: #102d52; }
+.project-role { color: #076a68; font: 600 12px/1.6 Arial, sans-serif; }
+#projects details { margin-top: 6px; color: #526074; font-size: 13px; }
+#projects strong { color: #15243c; }
+#projects summary { cursor: pointer; list-style: none; }
+#projects summary::-webkit-details-marker { display: none; }
+#projects summary span { white-space: nowrap; color: #36578c; font: 12px Arial, sans-serif; }
+#projects summary:hover span { text-decoration: underline; }
+#projects details[open] span { display: none; }
+#projects details[open] summary::after { content: "  Show fewer"; color: #36578c; font: 12px Arial, sans-serif; }
+#projects p { margin: 7px 0 11px; }
+.project-links { display: flex; align-items: center; gap: 9px; flex-wrap: wrap; }
+.project-links a { color: #234c79; font: 600 12px Arial, sans-serif; }
+.project-links a:not(:has(img)) { padding: 6px 12px; background: #edf4fb; border-radius: 5px; }
+.project-links a:first-child { background: #193d68; color: white; }
+.project-links a:hover { text-decoration: underline; }
+
+@media (max-width: 1027px) {
+  #content { width: auto; max-width: 705px; padding: 20px 4%; display: flex; flex-direction: column; }
+  #left, #gallery, table, #news, #papers { width: 100%; box-sizing: border-box; }
+  #news { order: 1; margin: 20px 0; }
+  #papers { float: none; }
+  #visitor-map { overflow: hidden; }
+}
+@media (max-width: 620px) {
+  #projects article { grid-template-columns: 1fr; gap: 12px; }
+  .project-figure { max-width: 360px; margin: auto; }
+  #left > table:first-child td { display: block; text-align: center; }
+  #left > table:first-child img { float: none; height: 180px; }
+  .profile-info p { margin-right: 0; }
+  .profile-info h1 { font-size: 24px; }
+}
