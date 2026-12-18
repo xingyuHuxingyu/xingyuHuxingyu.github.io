@@ -79,9 +79,7 @@ IMG {
 #intro {
 	FLOAT: left; CLEAR: both
 }
-#papers {
-	FLOAT: left; CLEAR: both
-}
+
 #left {
 	FLOAT: left; WIDTH: 705px
 }
@@ -122,7 +120,7 @@ A.thumbnail:hover {
 	PADDING-BOTTOM: 7px; MARGIN-TOP: 5px
 }
 
-#projects {
+#papers, #projects {
   clear: both;
   max-width: 680px;
   font-size: 14px;
@@ -130,8 +128,8 @@ A.thumbnail:hover {
 }
 #projects sup { color: #076a68; font: bold 12px/0 Arial, sans-serif; }
 .author-key { display: inline-block; margin-bottom: 12px; color: #526074; font: 12px Arial, sans-serif; }
-#projects h2 { margin-right: 10px; }
-#projects article {
+#papers h2, #projects h2 { margin-right: 10px; }
+#papers .illustrated, #projects article {
   display: grid;
   grid-template-columns: 35% 1fr;
   gap: 20px;
@@ -139,7 +137,15 @@ A.thumbnail:hover {
   padding: 18px 0;
   border-top: 1px solid #dbe4ec;
 }
-#projects article:last-child { border-bottom: 1px solid #dbe4ec; }
+#papers article:last-child, #projects article:last-child { border-bottom: 1px solid #dbe4ec; }
+#papers article { padding: 18px 0; border-top: 1px solid #dbe4ec; }
+#papers h3 { margin: 6px 0; color: #102d52; font-size: 17px; line-height: 1.3; }
+#papers p { margin: 0; color: #526074; font-size: 13px; }
+#papers strong { color: #15243c; }
+#papers .project-links { margin-top: 12px; color: #526074; }
+.venue { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; color: #076a68; font: 600 12px Arial, sans-serif; }
+.venue .award { border-radius: 5px; padding: 4px 8px; background: #fff2d6; color: #894500; }
+.venue .award:hover { text-decoration: underline; }
 .project-figure {
   display: block;
   padding: 5px;
@@ -170,11 +176,10 @@ A.thumbnail:hover {
   #content { width: auto; max-width: 705px; padding: 20px 4%; display: flex; flex-direction: column; }
   #left, #gallery, table, #news, #papers { width: 100%; box-sizing: border-box; }
   #news { order: 1; margin: 20px 0; }
-  #papers { float: none; }
   #visitor-map { overflow: hidden; }
 }
 @media (max-width: 620px) {
-  #projects article { grid-template-columns: 1fr; gap: 12px; }
+  #papers .illustrated, #projects article { grid-template-columns: 1fr; gap: 12px; }
   .project-figure { max-width: 360px; margin: auto; }
   #left > table:first-child td { display: block; text-align: center; }
   #left > table:first-child img { float: none; height: 180px; }
